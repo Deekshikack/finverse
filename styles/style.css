@@ -1,0 +1,67 @@
+* {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: #111827;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.navbar .logo {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+}
+.navbar .menu {
+    display: flex;
+    gap: 24px;
+}
+.navbar .menu p {
+    color: #cbd5e1;
+    margin: 0;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 20px;
+}
+.hero h1 { margin: 0 0 8px 0; font-size: 28px; }
+.hero p { margin: 0; opacity: 0.9; }
+
+.metric {
+    background: #1f2937;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+}
+.metric-title { color: #9ca3af; font-size: 13px; }
+.metric-value { color: #fff; font-size: 24px; font-weight: 700; margin-top: 4px; }
+
+.card {
+    background: #1f2937;
+    border-radius: 12px;
+    padding: 20px;
+    color: #e5e7eb;
+    min-height: 200px;
+}
+.card h3 { color: #fff; margin-top: 0; }
+
+.agent {
+    background: #1f2937;
+    border-left: 4px solid #7c3aed;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    color: #e5e7eb;
+}
+.agent h4 { margin: 0 0 6px 0; color: #fff; font-size: 15px; }
+.agent.done { border-left-color: #22c55e; }
+.agent.flag { border-left-color: #ef4444; }

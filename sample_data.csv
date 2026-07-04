@@ -1,0 +1,15 @@
+date,category,amount,merchant
+2025-06-01,Rent,15000,Landlord
+2025-06-02,Groceries,2200,BigBasket
+2025-06-03,Subscription,499,Netflix
+2025-06-03,Subscription,499,Netflix
+2025-06-05,Dining,1800,Zomato
+2025-06-07,Transport,900,Uber
+2025-06-10,Subscription,199,Spotify
+2025-06-12,Shopping,5000,Amazon
+2025-06-15,Groceries,2100,BigBasket
+2025-06-18,Dining,2200,Swiggy
+2025-06-20,Bills,1200,Electricity
+2025-06-22,Investment,5000,SIP
+2025-06-25,Shopping,7000,Myntra
+2025-06-28,Transport,850,Uber
